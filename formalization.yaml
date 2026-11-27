@@ -10,15 +10,18 @@ project:
     Lebesgue exponents 1 ≤ p,q ≤ ∞. Write B_d = {0,1}^d ⊂ ℤ^d,
     1/∞ = 0, 1/p′ = 1−1/p and 1/q′ = 1−1/q. On ℤ^d and B_d use
     counting measure. On 𝕋^d = (ℝ/ℤ)^d use Haar probability measure.
+    
     Theorem 1 gives the equivalence of the following three assertions.
     (i) For every positive integer d and every complex f supported on B_d,
     the polynomial F(ξ) = Σ_{x∈B_d} f(x) exp(−2πi x·ξ) satisfies
-    ‖F‖_{L^q(𝕋^d)} ≤ ‖f‖_{ℓ^p(B_d)}. (ii) For every positive d
+    ‖F‖_{L^q(𝕋^d)} ≤ ‖f‖_{ℓ^p(B_d)}. 
+    (ii) For every positive d
     and every g ∈ L^{q′}(𝕋^d), let ĝ(x) be the integral of
     g(ξ) exp(−2πi x·ξ) against Haar probability measure. Then
     ‖ĝ|_{B_d}‖_{ℓ^{p′}(B_d)} ≤ ‖g‖_{L^{q′}(𝕋^d)}.
     (iii) The lower bound on 1/p is 1/2 if 1 ≤ q < 2,
     log₂(Γ(q+1)/Γ(q/2+1)^2)/q if 2 ≤ q < ∞, and 1 if q = ∞.
+    
     For Theorem 6 define ordinary lattice convolution by
     (f*g)(z) = Σ_y f(z−y)g(y). The estimate
     ‖f*g‖_{ℓ^q(ℤ^d)} ≤ ‖f‖_{ℓ^p(B_d)} ‖g‖_{ℓ^p(B_d)}
@@ -68,7 +71,7 @@ automation:
 review:
   status: "Independent AI statement, proof and clarity reviews."
   reviewers: ["Codex AI source reviewer", "Codex AI proof reviewers"]
-  notes: "See docs/statement-review.md and the two proof narratives. Human approval and Palomar editorial review are outside these records."
+  notes: "See docs/statement-review.md and the two proof narratives."
 fidelity:
   divergences: >-
     Binary arrays parametrize the source functions by zero extension. The Fourier kernels
@@ -94,4 +97,4 @@ acknowledgements: >-
   The proof uses mathlib's Fourier characters and orthonormality on the unit torus,
   product Haar integration, Hölder and Minkowski inequalities, beta–gamma identities,
   real powers and calculus. Attribution for adapted source appears in FourPoint.lean
-  and in the Comparator script. The project layout follows the lean-dfr example.
+  and in the Comparator script.
