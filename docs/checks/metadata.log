@@ -1,0 +1,7 @@
+$ python3 -c 'import json,jsonschema,yaml,sys; jsonschema.Draft7Validator(json.load(open(sys.argv[1]))).validate(yaml.safe_load(open("formalization.yaml"))); print("PASS")' /workspace/scratch/075eee563b44/tooling/metadata-schema.json
+PASS
+exit code: 0
+Python 3.12.14, PyYAML 6.0.3, jsonschema 4.26.0.
+Schema URL: https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+Schema SHA-256: 25ff6b25ca4511635aff4443cf20480c15e59dddf19591c730950b442ea54fce
+Metadata SHA-256: 38173a5c827e31478695d39e60089787bf6f2516ab063dcd1b728707b9ec1e7f

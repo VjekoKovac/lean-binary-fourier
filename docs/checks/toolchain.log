@@ -1,0 +1,19 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+$ bwrap --version
+bubblewrap 0.12.0
+$ git -C .lake/packages/mathlib rev-parse HEAD
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+$ sha256sum Challenge.lean comparator.json lake-manifest.json
+246ab130c9cde34fec24862cc2efef1983c7e4a175fe4c444d0d10eb10277a21  Challenge.lean
+6c1bb413ea00cf445b729acd1fd84644d09a771c33eb9d0b938cb9dfb2b0ecc1  comparator.json
+9b1dcc1624934eff7bb30c18ebba5d6fdb41b98c45e00bee21bf450f41ddb178  lake-manifest.json
+$ sha256sum [toolchain binaries]
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  lean
+42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  lake
+8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5  leanexport
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  leanchecker
+8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8  nanoda_bin
+4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef  con-ron

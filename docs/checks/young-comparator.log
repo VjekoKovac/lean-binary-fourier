@@ -1,0 +1,47 @@
+Theorem 6 independently checked before the combined replay.
+Lean toolchain: leanprover/lean4:v4.36.0
+Working directory: repository root
+Input configuration (identical to comparator.json except theorem_names):
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BinaryFourier.theorem_6"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
+
+Command (workspace):
+  ../tooling/with-offline-namespace.sh ./scripts/verify-comparator.sh ../tooling/four/comparator-young.json
+Command on a standard Linux host after saving the configuration above to comparator-young.json:
+  ./scripts/verify-comparator.sh comparator-young.json
+
+Resolving dependencies
+Building Challenge
+⚠ [6256/6258] Replayed Challenge
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:72:8: declaration uses `sorry`
+Build completed successfully (6258 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BinaryFourier.theorem_6, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [7468/7470] Built Solution (1.6s)
+Build completed successfully (7470 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, BinaryFourier.theorem_6, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 30681 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	1m44.696s
+user	0m10.355s
+sys	0m1.103s

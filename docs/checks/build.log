@@ -1,0 +1,7 @@
+$ lake build BinaryFourier Challenge Solution
+⚠ [7590/7598] Replayed Challenge
+warning: Challenge.lean:67:8: declaration uses `sorry`
+warning: Challenge.lean:72:8: declaration uses `sorry`
+✔ [7596/7598] Built BinaryFourier (9.5s)
+Build completed successfully (7598 jobs).
+Exit status: 0
