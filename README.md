@@ -6,7 +6,7 @@ Let $B_d=\{0,1\}^d\subset\mathbb Z^d$, $d\ge1$, and $1\le p,q\le\infty$. Use cou
 
 | Theorem | Uniform estimate | Necessary and sufficient condition |
 | --- | --- | --- |
-| 1 | Fourier synthesis from $\ell^p(B_d)$ to $L^q(\mathbb T^d)$, or equivalently Fourier restriction from $L^{q'}(\mathbb T^d)$ to $\ell^{p'}(B_d)$ | $1/p\ge 1/2$ for $q<2$, $1/p\ge q^{-1}\log_2[\Gamma(q+1)/\Gamma(q/2+1)^2]$ for $2\le q<\infty$, and $p=1$ for $q=\infty$ |
+| 1 | Fourier extension from $\ell^p(B_d)$ to $L^q(\mathbb T^d)$, or equivalently Fourier restriction from $L^{q'}(\mathbb T^d)$ to $\ell^{p'}(B_d)$ | $1/p\ge 1/2$ for $q<2$, $1/p\ge q^{-1}\log_2[\Gamma(q+1)/\Gamma(q/2+1)^2]$ for $2\le q<\infty$, and $p=1$ for $q=\infty$ |
 | 6 | Ordinary complex convolution from $\ell^p(B_d)\times\ell^p(B_d)$ to $\ell^q(\mathbb Z^d)$ | $1/p\ge(2q)^{-1}\log_2(2^q+2)$ for $q<\infty$, and $p\le2$ for $q=\infty$ |
 
 Each estimate is universally quantified over all positive dimensions and all inputs. Theorem 1 asserts three-way equivalence. The standalone challenge states two biconditionals with the same exponent condition. The functions on the finite cube parametrize the paper’s supported lattice functions exactly. Separate Lean lemmas establish this correspondence by zero extension. [Challenge](Challenge.lean) · [Proofs](Solution.lean) · [Lattice equivalences](BinaryFourier/Lattice.lean)
