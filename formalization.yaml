@@ -11,10 +11,10 @@ project:
     in every dimension d for complex functions supported on {0,1}^d ⊂ ℤ^d.
     For 1 ≤ p,q ≤ ∞, the Hausdorff–Young estimate from ℓ^p to L^q(𝕋^d)
     holds exactly when
-    p ≤ 2 for q < 2, 1/p ≥ log₂(Γ(q+1)/Γ(q/2+1)²)/q for 2 ≤ q < ∞,
+    p ≤ 2 for q < 2, 1/p ≥ (log₂(Γ(q+1)/Γ(q/2+1)²))/q for 2 ≤ q < ∞,
     and p = 1 for q = ∞. The convolution estimate from ℓ^p × ℓ^p to ℓ^q
     holds exactly when 
-    1/p ≥ log₂(2^q+2)/(2q) for finite q, and p ≤ 2 for q = ∞.
+    1/p ≥ (log₂(2^q+2))/(2q) for finite q, and p ≤ 2 for q = ∞.
 classification:
   arxiv: ["math.CA", "cs.IT", "math.CO"]
   msc2020: ["42A05", "05D05", "94A17", "42B05"]
