@@ -6,28 +6,15 @@ project:
   responsible_maintainers: ["Vjekoslav Kovač"]
   license: "Apache-2.0"
   description: >-
-    Theorems 1 and 6 of arXiv:2507.01359v1 concern all real extended
-    Lebesgue exponents 1 ≤ p,q ≤ ∞. Write B_d = {0,1}^d ⊂ ℤ^d,
-    1/∞ = 0, 1/p′ = 1−1/p and 1/q′ = 1−1/q. On ℤ^d and B_d use
-    counting measure. On 𝕋^d = (ℝ/ℤ)^d use Haar probability measure.
-    
-    Theorem 1 gives the equivalence of the following three assertions.
-    (i) For every positive integer d and every complex f supported on B_d,
-    the polynomial F(ξ) = Σ_{x∈B_d} f(x) exp(−2πi x·ξ) satisfies
-    ‖F‖_{L^q(𝕋^d)} ≤ ‖f‖_{ℓ^p(B_d)}. 
-    (ii) For every positive d
-    and every g ∈ L^{q′}(𝕋^d), let ĝ(x) be the integral of
-    g(ξ) exp(−2πi x·ξ) against Haar probability measure. Then
-    ‖ĝ|_{B_d}‖_{ℓ^{p′}(B_d)} ≤ ‖g‖_{L^{q′}(𝕋^d)}.
-    (iii) The lower bound on 1/p is 1/2 if 1 ≤ q < 2,
-    log₂(Γ(q+1)/Γ(q/2+1)^2)/q if 2 ≤ q < ∞, and 1 if q = ∞.
-    
-    For Theorem 6 define ordinary lattice convolution by
-    (f*g)(z) = Σ_y f(z−y)g(y). The estimate
-    ‖f*g‖_{ℓ^q(ℤ^d)} ≤ ‖f‖_{ℓ^p(B_d)} ‖g‖_{ℓ^p(B_d)}
-    holds simultaneously for every positive dimension d and every pair of
-    complex functions f,g supported on B_d if and only if 1/p ≥ log₂(2^q+2)/(2q)
-    for finite q, or 1/p ≥ 1/2 for q = ∞. Both estimates have constant one.
+    Theorems 1 and 6 of arXiv:2507.01359v1 characterize when the Hausdorff–Young
+    and equal-exponent Young convolution inequalities hold with constant 1
+    in every dimension d for complex functions supported on {0,1}^d ⊂ ℤ^d.
+    For 1 ≤ p,q ≤ ∞, the Hausdorff–Young estimate from ℓ^p to L^q(𝕋^d)
+    holds exactly when
+    p ≤ 2 for q < 2, 1/p ≥ log₂(Γ(q+1)/Γ(q/2+1)²)/q for 2 ≤ q < ∞,
+    and p = 1 for q = ∞. The convolution estimate from ℓ^p × ℓ^p to ℓ^q
+    holds exactly when 
+    1/p ≥ log₂(2^q+2)/(2q) for finite q, and p ≤ 2 for q = ∞.
 classification:
   arxiv: ["math.CA", "cs.IT", "math.CO"]
   msc2020: ["42A05", "05D05", "94A17", "42B05"]
